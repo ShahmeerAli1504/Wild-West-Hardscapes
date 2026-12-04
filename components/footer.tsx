@@ -52,6 +52,7 @@ export function Footer() {
             <a className={social} href={CONTACT.INSTAGRAM} target="_blank" rel="noopener" aria-label="Instagram">IG</a>
             <a className={social} href={CONTACT.TIKTOK} target="_blank" rel="noopener" aria-label="TikTok">TT</a>
             <a className={social} href={CONTACT.FACEBOOK} target="_blank" rel="noopener" aria-label="Facebook">FB</a>
+            <a className={social} href={CONTACT.GOOGLE} target="_blank" rel="noopener" aria-label="Google Business Profile">G</a>
           </div>
         </div>
       </div>

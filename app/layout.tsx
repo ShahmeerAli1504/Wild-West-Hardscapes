@@ -7,7 +7,7 @@ const oswald = Oswald({ weight: ["400", "500", "600", "700"], subsets: ["latin"]
 const barlow = Barlow({ weight: ["400", "500", "600", "700"], subsets: ["latin"], variable: "--font-barlow", display: "swap" });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://www.wildwesthardscapes.com"),
   title: "Wild West Hardscapes LLC | Pavers, Retaining Walls & Backyard Remodels in Reno, NV",
   description:
     "Wild West Hardscapes LLC builds paver patios, driveways, retaining walls, fire pits, water features, artificial turf, putting greens and lighting in pavers across Reno & Northern Nevada. NV Lic. #0096054. Free estimates — call or text 775-229-2991.",
@@ -16,7 +16,13 @@ export const metadata: Metadata = {
     type: "website",
     title: "Wild West Hardscapes LLC — Your Vision. Our Craft.",
     description: "Paver patios, retaining walls, fire pits, turf & complete backyard transformations in Reno & Northern Nevada. Free estimates.",
-    images: ["/assets/img/patio-firepit-hero.jpg"],
+    url: "/",
+    siteName: "Wild West Hardscapes LLC",
+    images: [{ url: "/assets/img/og-logo.jpg", width: 1200, height: 630, alt: "Wild West Hardscapes LLC logo" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/assets/img/og-logo.jpg"],
   },
 };
 
@@ -40,6 +46,7 @@ const jsonLd = {
     "https://www.instagram.com/wildwesthardscapes/",
     "https://www.facebook.com/profile.php?id=61595977372303",
     "https://www.tiktok.com/@wildwesthardscape",
+    "https://share.google/EqDw5d4JBsburmNnC",
   ],
 };
 

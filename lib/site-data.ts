@@ -4,6 +4,7 @@ export const CONTACT = {
   INSTAGRAM: "https://www.instagram.com/wildwesthardscapes/",
   TIKTOK: "https://www.tiktok.com/@wildwesthardscape",
   FACEBOOK: "https://www.facebook.com/profile.php?id=61595977372303",
+  GOOGLE: "https://share.google/EqDw5d4JBsburmNnC",
 };
 
 export type IconName =
